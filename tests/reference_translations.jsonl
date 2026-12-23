@@ -1,0 +1,100 @@
+{"id":"case_001","reference":"你回家路上能顺便买些牛奶和鸡蛋吗？"}
+{"id":"case_002","reference":"因为路上堵车，我会迟到大约十分钟。"}
+{"id":"case_003","reference":"天气应用说今天下午可能会下雨，所以带把伞吧。"}
+{"id":"case_004","reference":"我们六点在车站附近的咖啡店见吧。"}
+{"id":"case_005","reference":"我手机快没电了，你有充电器吗？"}
+{"id":"case_006","reference":"我终于读完了你上个月借给我的那本书。"}
+{"id":"case_007","reference":"我不在的时候别忘了给植物浇水。"}
+{"id":"case_008","reference":"孩子们睡着了，请小声一点。"}
+{"id":"case_009","reference":"我们应该在票卖完之前订票。"}
+{"id":"case_010","reference":"我今晚想做点简单的饭菜。"}
+{"id":"case_011","reference":"央行连续第三次会议维持利率不变。"}
+{"id":"case_012","reference":"救援队在滑坡发生两天后抵达了那个偏远村庄。"}
+{"id":"case_013","reference":"该公司公布季度营收增长12%。"}
+{"id":"case_014","reference":"议员们正在讨论一项将扩大公共交通资金的议案。"}
+{"id":"case_015","reference":"一项新研究将持续热浪与住院人数上升联系起来。"}
+{"id":"case_016","reference":"该卫星于今天清晨成功发射。"}
+{"id":"case_017","reference":"有关贸易协定的谈判于周一在日内瓦重启。"}
+{"id":"case_018","reference":"野火迫使数千名居民撤离沿海地区。"}
+{"id":"case_019","reference":"这座博物馆在历经两年翻修后将于下月重新开放。"}
+{"id":"case_020","reference":"在发布盈利预警后，这家芯片制造商的股价大幅下跌。"}
+{"id":"case_021","reference":"关闭此窗口前是否保存更改？"}
+{"id":"case_022","reference":"您的会话已过期，请重新登录。"}
+{"id":"case_023","reference":"将文件拖到此处，或点击浏览。"}
+{"id":"case_024","reference":"有可用更新。重启应用以安装。"}
+{"id":"case_025","reference":"此操作无法撤销。"}
+{"id":"case_026","reference":"网络连接已断开，5秒后重试……"}
+{"id":"case_027","reference":"选择导出的目标文件夹。"}
+{"id":"case_028","reference":"继续操作需要双重身份验证。"}
+{"id":"case_029","reference":"文件过大，无法上传（上限：25 MB）。"}
+{"id":"case_030","reference":"使用按流量计费的连接时，同步会暂停。"}
+{"id":"case_031","reference":"启动服务器之前，请先运行迁移脚本。"}
+{"id":"case_032","reference":"如果未找到该用户，此函数返回 null。"}
+{"id":"case_033","reference":"该 API 的速率限制为每个密钥每分钟 60 次请求。"}
+{"id":"case_034","reference":"使用你喜欢的包管理器安装依赖。"}
+{"id":"case_035","reference":"已弃用：请改用异步版本。"}
+{"id":"case_036","reference":"配置文件在启动时解析并缓存到内存中。"}
+{"id":"case_037","reference":"将该调用包在 try 块中，以便妥善处理超时。"}
+{"id":"case_038","reference":"默认情况下，日志写入 stderr。"}
+{"id":"case_039","reference":"运行测试前，请确保工作目录是干净的。"}
+{"id":"case_040","reference":"使用 --dry-run 标志可在不应用更改的情况下预览变更。"}
+{"id":"case_041","reference":"结果表明，睡眠时长与认知表现之间存在强相关性。"}
+{"id":"case_042","reference":"我们在六个月内收集了1200名参与者的数据。"}
+{"id":"case_043","reference":"然而，以往的研究并未控制社会经济地位这一因素。"}
+{"id":"case_044","reference":"所提出的方法在三个数据集上均优于基线。"}
+{"id":"case_045","reference":"该效应具有统计学显著性（p < 0.05）。"}
+{"id":"case_046","reference":"需要进一步研究以确定因果关系。"}
+{"id":"case_047","reference":"实验重复了三次以减少测量误差。"}
+{"id":"case_048","reference":"我们的发现与 Chen 等人报告的结果一致。"}
+{"id":"case_049","reference":"参与者被随机分配到治疗组或对照组。"}
+{"id":"case_050","reference":"该模型假设误差是独立同分布的。"}
+{"id":"case_051","reference":"按对角顺序将法兰螺栓拧紧至45 N·m。"}
+{"id":"case_052","reference":"轴承座的同轴度必须在0.02毫米以内。"}
+{"id":"case_053","reference":"在给系统加压前，检查液压管路是否泄漏。"}
+{"id":"case_054","reference":"该变速箱采用传动比为3:1的斜齿轮。"}
+{"id":"case_055","reference":"每运行500小时润滑一次主轴。"}
+{"id":"case_056","reference":"该泵在8巴压力下的额定流量为每分钟120升。"}
+{"id":"case_057","reference":"刹车片磨损已超过使用极限。"}
+{"id":"case_058","reference":"确保轴键正确嵌入键槽。"}
+{"id":"case_059","reference":"孔径公差为 ±0.01 毫米。"}
+{"id":"case_060","reference":"不得超过联轴器的最大扭矩。"}
+{"id":"case_061","reference":"物理信息损失将数据失配与控制方程（PDE）残差相结合。"}
+{"id":"case_062","reference":"我们使用神经网络来逼近纳维–斯托克斯方程的解。"}
+{"id":"case_063","reference":"控制器根据估计的状态误差调整增益。"}
+{"id":"case_064","reference":"配点从计算域中均匀采样。"}
+{"id":"case_065","reference":"MPC 的预测时域设为20步，控制间隔为0.1秒。"}
+{"id":"case_066","reference":"加入 PID 项可减小稳态误差，但可能增大超调。"}
+{"id":"case_067","reference":"李雅普诺夫函数沿闭环轨迹单调递减。"}
+{"id":"case_068","reference":"训练在2万次迭代后收敛，最终损失为3e-4。"}
+{"id":"case_069","reference":"传感器噪声在输入控制器之前经过卡尔曼滤波。"}
+{"id":"case_070","reference":"学到的策略在硬件在环试验台上得到了验证。"}
+{"id":"case_071","reference":"尽管初步结果令人鼓舞，但团队决定在更真实的条件下重复实验，因为实验室装置并未考虑现场部署中出现的温度波动。"}
+{"id":"case_072","reference":"请注意，上传到共享文件夹的任何文件都会对组织内所有人可见，因此在继续操作前请删除敏感信息。"}
+{"id":"case_073","reference":"这份历经数月拖延和数轮修订后才发布的报告得出结论：当前的维护计划成本过高，且效果不足。"}
+{"id":"case_074","reference":"如果温度超过阈值持续十秒以上，系统会自动关机，并向值班操作员发送警报。"}
+{"id":"case_075","reference":"虽然新算法在小图上更快，但其扩展性较差，在大型网络上可能比原始实现需要多得多的内存。"}
+{"id":"case_076","reference":"# 安装\n\n1. 克隆仓库。\n2. 运行 `make install`。\n3. 重启服务。"}
+{"id":"case_077","reference":"**注意：** 此选项仅在 2.0 及更高版本中可用。"}
+{"id":"case_078","reference":"```python\nfor i in range(10):\n    print(i)\n```"}
+{"id":"case_079","reference":"详情请参阅[配置指南](https://example.com/config)。"}
+{"id":"case_080","reference":"| 参数 | 默认值 |\n|---|---|\n| timeout | 30 |\n| retries | 3 |"}
+{"id":"case_081","reference":"令 $x_i$ 表示输入向量，$y_i = f(x_i) + \\epsilon_i$ 表示观测值。"}
+{"id":"case_082","reference":"使用公式 {formula} 求解 {variable}。"}
+{"id":"case_083","reference":"损失定义为 L = (1/N) * sum((y_hat - y)^2)。"}
+{"id":"case_084","reference":"将 α = 0.01 和 β = 2.5 代入公式 (3)。"}
+{"id":"case_085","reference":"若 x > 0，则返回 sqrt(x)，否则返回 0。"}
+{"id":"case_086","reference":"Please send the meeting minutes to my email."}
+{"id":"case_087","reference":"The server restarted twice last night."}
+{"id":"case_088","reference":"The response time of this API is about 200 milliseconds."}
+{"id":"case_089","reference":"We need to finish testing before next Monday."}
+{"id":"case_090","reference":"If the model fails to load, check whether the file path is correct."}
+{"id":"case_091","reference":"The system supports Chinese-English translation and streaming output."}
+{"id":"case_092","reference":"The process was terminated by the operating system due to insufficient memory."}
+{"id":"case_093","reference":"Please restart the service after modifying the configuration."}
+{"id":"case_094","reference":"Experimental results show that the quantized model has a slight drop in accuracy."}
+{"id":"case_095","reference":"This part needs regular lubrication to reduce wear."}
+{"id":"case_096","reference":"The controller adjusts the output in real time based on sensor data."}
+{"id":"case_097","reference":"The formula given in the paper does not match the code implementation."}
+{"id":"case_098","reference":"Before downloading, check whether a complete model already exists locally."}
+{"id":"case_099","reference":"We measured energy consumption only while running on battery power."}
+{"id":"case_100","reference":"Long texts should be split at sentence boundaries to avoid truncation."}

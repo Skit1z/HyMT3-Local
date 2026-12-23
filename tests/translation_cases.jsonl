@@ -1,0 +1,100 @@
+{"id":"case_001","category":"daily","source_lang":"en","target_lang":"zh","source":"Could you pick up some milk and eggs on your way home?"}
+{"id":"case_002","category":"daily","source_lang":"en","target_lang":"zh","source":"I'll be running about ten minutes late because of traffic."}
+{"id":"case_003","category":"daily","source_lang":"en","target_lang":"zh","source":"The weather app says it might rain this afternoon, so take an umbrella."}
+{"id":"case_004","category":"daily","source_lang":"en","target_lang":"zh","source":"Let's meet at the coffee shop near the station at six."}
+{"id":"case_005","category":"daily","source_lang":"en","target_lang":"zh","source":"My phone battery is almost dead; do you have a charger?"}
+{"id":"case_006","category":"daily","source_lang":"en","target_lang":"zh","source":"I finally finished that book you lent me last month."}
+{"id":"case_007","category":"daily","source_lang":"en","target_lang":"zh","source":"Don't forget to water the plants while I'm away."}
+{"id":"case_008","category":"daily","source_lang":"en","target_lang":"zh","source":"The kids are asleep, so please keep your voice down."}
+{"id":"case_009","category":"daily","source_lang":"en","target_lang":"zh","source":"We should book the tickets before they sell out."}
+{"id":"case_010","category":"daily","source_lang":"en","target_lang":"zh","source":"I'm thinking of cooking something simple for dinner tonight."}
+{"id":"case_011","category":"news","source_lang":"en","target_lang":"zh","source":"The central bank held interest rates steady for a third consecutive meeting."}
+{"id":"case_012","category":"news","source_lang":"en","target_lang":"zh","source":"Rescue teams reached the remote village two days after the landslide."}
+{"id":"case_013","category":"news","source_lang":"en","target_lang":"zh","source":"The company reported a 12 percent rise in quarterly revenue."}
+{"id":"case_014","category":"news","source_lang":"en","target_lang":"zh","source":"Lawmakers are debating a bill that would expand public transit funding."}
+{"id":"case_015","category":"news","source_lang":"en","target_lang":"zh","source":"A new study links prolonged heat waves to higher hospital admissions."}
+{"id":"case_016","category":"news","source_lang":"en","target_lang":"zh","source":"The satellite was launched successfully early this morning."}
+{"id":"case_017","category":"news","source_lang":"en","target_lang":"zh","source":"Negotiations over the trade agreement resumed in Geneva on Monday."}
+{"id":"case_018","category":"news","source_lang":"en","target_lang":"zh","source":"Wildfires forced thousands of residents to evacuate the coastal region."}
+{"id":"case_019","category":"news","source_lang":"en","target_lang":"zh","source":"The museum will reopen next month after a two-year renovation."}
+{"id":"case_020","category":"news","source_lang":"en","target_lang":"zh","source":"Shares of the chipmaker fell sharply after the earnings warning."}
+{"id":"case_021","category":"ui","source_lang":"en","target_lang":"zh","source":"Save changes before closing this window?"}
+{"id":"case_022","category":"ui","source_lang":"en","target_lang":"zh","source":"Your session has expired. Please sign in again."}
+{"id":"case_023","category":"ui","source_lang":"en","target_lang":"zh","source":"Drag files here or click to browse."}
+{"id":"case_024","category":"ui","source_lang":"en","target_lang":"zh","source":"Updates are available. Restart the application to install them."}
+{"id":"case_025","category":"ui","source_lang":"en","target_lang":"zh","source":"This action cannot be undone."}
+{"id":"case_026","category":"ui","source_lang":"en","target_lang":"zh","source":"Network connection lost. Retrying in 5 seconds..."}
+{"id":"case_027","category":"ui","source_lang":"en","target_lang":"zh","source":"Choose a destination folder for the export."}
+{"id":"case_028","category":"ui","source_lang":"en","target_lang":"zh","source":"Two-factor authentication is required to continue."}
+{"id":"case_029","category":"ui","source_lang":"en","target_lang":"zh","source":"The file is too large to upload (limit: 25 MB)."}
+{"id":"case_030","category":"ui","source_lang":"en","target_lang":"zh","source":"Sync is paused while you are on a metered connection."}
+{"id":"case_031","category":"devdocs","source_lang":"en","target_lang":"zh","source":"Run the migration script before starting the server."}
+{"id":"case_032","category":"devdocs","source_lang":"en","target_lang":"zh","source":"This function returns null if the user is not found."}
+{"id":"case_033","category":"devdocs","source_lang":"en","target_lang":"zh","source":"The API rate limit is 60 requests per minute per key."}
+{"id":"case_034","category":"devdocs","source_lang":"en","target_lang":"zh","source":"Install dependencies with the package manager of your choice."}
+{"id":"case_035","category":"devdocs","source_lang":"en","target_lang":"zh","source":"Deprecated: use the async version instead."}
+{"id":"case_036","category":"devdocs","source_lang":"en","target_lang":"zh","source":"The config file is parsed at startup and cached in memory."}
+{"id":"case_037","category":"devdocs","source_lang":"en","target_lang":"zh","source":"Wrap the call in a try block to handle timeouts gracefully."}
+{"id":"case_038","category":"devdocs","source_lang":"en","target_lang":"zh","source":"By default, logs are written to stderr."}
+{"id":"case_039","category":"devdocs","source_lang":"en","target_lang":"zh","source":"Make sure the working directory is clean before running tests."}
+{"id":"case_040","category":"devdocs","source_lang":"en","target_lang":"zh","source":"Use the --dry-run flag to preview changes without applying them."}
+{"id":"case_041","category":"academic","source_lang":"en","target_lang":"zh","source":"The results suggest a strong correlation between sleep duration and cognitive performance."}
+{"id":"case_042","category":"academic","source_lang":"en","target_lang":"zh","source":"We collected data from 1,200 participants over a period of six months."}
+{"id":"case_043","category":"academic","source_lang":"en","target_lang":"zh","source":"Previous studies, however, did not control for socioeconomic status."}
+{"id":"case_044","category":"academic","source_lang":"en","target_lang":"zh","source":"The proposed method outperforms the baseline on all three datasets."}
+{"id":"case_045","category":"academic","source_lang":"en","target_lang":"zh","source":"This effect was statistically significant (p < 0.05)."}
+{"id":"case_046","category":"academic","source_lang":"en","target_lang":"zh","source":"Further research is needed to establish causality."}
+{"id":"case_047","category":"academic","source_lang":"en","target_lang":"zh","source":"The experiment was repeated three times to reduce measurement error."}
+{"id":"case_048","category":"academic","source_lang":"en","target_lang":"zh","source":"Our findings are consistent with those reported by Chen et al."}
+{"id":"case_049","category":"academic","source_lang":"en","target_lang":"zh","source":"Participants were randomly assigned to either the treatment or control group."}
+{"id":"case_050","category":"academic","source_lang":"en","target_lang":"zh","source":"The model assumes that errors are independent and identically distributed."}
+{"id":"case_051","category":"mechanical","source_lang":"en","target_lang":"zh","source":"Tighten the flange bolts to 45 N·m in a diagonal pattern."}
+{"id":"case_052","category":"mechanical","source_lang":"en","target_lang":"zh","source":"The bearing housing must be aligned within 0.02 mm."}
+{"id":"case_053","category":"mechanical","source_lang":"en","target_lang":"zh","source":"Inspect the hydraulic lines for leaks before pressurizing the system."}
+{"id":"case_054","category":"mechanical","source_lang":"en","target_lang":"zh","source":"The gearbox uses a helical gear with a 3:1 reduction ratio."}
+{"id":"case_055","category":"mechanical","source_lang":"en","target_lang":"zh","source":"Lubricate the spindle every 500 operating hours."}
+{"id":"case_056","category":"mechanical","source_lang":"en","target_lang":"zh","source":"The pump's rated flow is 120 liters per minute at 8 bar."}
+{"id":"case_057","category":"mechanical","source_lang":"en","target_lang":"zh","source":"Wear on the brake pads exceeded the service limit."}
+{"id":"case_058","category":"mechanical","source_lang":"en","target_lang":"zh","source":"Ensure the shaft key is seated properly in the keyway."}
+{"id":"case_059","category":"mechanical","source_lang":"en","target_lang":"zh","source":"The tolerance for the bore diameter is ±0.01 mm."}
+{"id":"case_060","category":"mechanical","source_lang":"en","target_lang":"zh","source":"Do not exceed the maximum torque of the coupling."}
+{"id":"case_061","category":"pinn_control","source_lang":"en","target_lang":"zh","source":"The physics-informed loss combines the data misfit with the residual of the governing PDE."}
+{"id":"case_062","category":"pinn_control","source_lang":"en","target_lang":"zh","source":"We use a neural network to approximate the solution of the Navier–Stokes equations."}
+{"id":"case_063","category":"pinn_control","source_lang":"en","target_lang":"zh","source":"The controller adjusts the gain based on the estimated state error."}
+{"id":"case_064","category":"pinn_control","source_lang":"en","target_lang":"zh","source":"Collocation points are sampled uniformly from the computational domain."}
+{"id":"case_065","category":"pinn_control","source_lang":"en","target_lang":"zh","source":"The MPC horizon was set to 20 steps with a control interval of 0.1 s."}
+{"id":"case_066","category":"pinn_control","source_lang":"en","target_lang":"zh","source":"Adding a PID term reduces steady-state error but may increase overshoot."}
+{"id":"case_067","category":"pinn_control","source_lang":"en","target_lang":"zh","source":"The Lyapunov function decreases monotonically along the closed-loop trajectories."}
+{"id":"case_068","category":"pinn_control","source_lang":"en","target_lang":"zh","source":"Training converged after 20,000 iterations with a final loss of 3e-4."}
+{"id":"case_069","category":"pinn_control","source_lang":"en","target_lang":"zh","source":"Sensor noise was filtered with a Kalman filter before being fed to the controller."}
+{"id":"case_070","category":"pinn_control","source_lang":"en","target_lang":"zh","source":"The learned policy was validated on a hardware-in-the-loop test bench."}
+{"id":"case_071","category":"long","source_lang":"en","target_lang":"zh","source":"Although the initial results were promising, the team decided to repeat the experiment under more realistic conditions, because the laboratory setup had not accounted for temperature fluctuations that occur in field deployments."}
+{"id":"case_072","category":"long","source_lang":"en","target_lang":"zh","source":"Please note that any files uploaded to the shared folder are visible to everyone in the organization, so remove sensitive information before you proceed."}
+{"id":"case_073","category":"long","source_lang":"en","target_lang":"zh","source":"The report, which was published after months of delays and several rounds of revisions, concludes that the current maintenance schedule is both too costly and insufficiently effective."}
+{"id":"case_074","category":"long","source_lang":"en","target_lang":"zh","source":"If the temperature exceeds the threshold for more than ten seconds, the system shuts down automatically and sends an alert to the operator on duty."}
+{"id":"case_075","category":"long","source_lang":"en","target_lang":"zh","source":"While the new algorithm is faster on small graphs, it scales poorly and may require significantly more memory than the original implementation on large networks."}
+{"id":"case_076","category":"markdown","source_lang":"en","target_lang":"zh","source":"# Installation\n\n1. Clone the repository.\n2. Run `make install`.\n3. Restart the service."}
+{"id":"case_077","category":"markdown","source_lang":"en","target_lang":"zh","source":"**Note:** This option is only available in version 2.0 and later."}
+{"id":"case_078","category":"markdown","source_lang":"en","target_lang":"zh","source":"```python\nfor i in range(10):\n    print(i)\n```"}
+{"id":"case_079","category":"markdown","source_lang":"en","target_lang":"zh","source":"See the [configuration guide](https://example.com/config) for details."}
+{"id":"case_080","category":"markdown","source_lang":"en","target_lang":"zh","source":"| Parameter | Default |\n|---|---|\n| timeout | 30 |\n| retries | 3 |"}
+{"id":"case_081","category":"math","source_lang":"en","target_lang":"zh","source":"Let $x_i$ denote the input vector and $y_i = f(x_i) + \\epsilon_i$ the observed value."}
+{"id":"case_082","category":"math","source_lang":"en","target_lang":"zh","source":"Solve for {variable} using the formula: {formula}"}
+{"id":"case_083","category":"math","source_lang":"en","target_lang":"zh","source":"The loss is defined as L = (1/N) * sum((y_hat - y)^2)."}
+{"id":"case_084","category":"math","source_lang":"en","target_lang":"zh","source":"Substitute α = 0.01 and β = 2.5 into Equation (3)."}
+{"id":"case_085","category":"math","source_lang":"en","target_lang":"zh","source":"If x > 0 then return sqrt(x), otherwise return 0."}
+{"id":"case_086","category":"zh_en","source_lang":"zh","target_lang":"en","source":"请把会议纪要发到我的邮箱。"}
+{"id":"case_087","category":"zh_en","source_lang":"zh","target_lang":"en","source":"服务器昨晚重启了两次。"}
+{"id":"case_088","category":"zh_en","source_lang":"zh","target_lang":"en","source":"这个接口的响应时间大约是200毫秒。"}
+{"id":"case_089","category":"zh_en","source_lang":"zh","target_lang":"en","source":"我们需要在下周一之前完成测试。"}
+{"id":"case_090","category":"zh_en","source_lang":"zh","target_lang":"en","source":"如果模型加载失败，请检查文件路径是否正确。"}
+{"id":"case_091","category":"zh_en","source_lang":"zh","target_lang":"en","source":"该系统支持中英互译和流式输出。"}
+{"id":"case_092","category":"zh_en","source_lang":"zh","target_lang":"en","source":"由于内存不足，进程被操作系统终止了。"}
+{"id":"case_093","category":"zh_en","source_lang":"zh","target_lang":"en","source":"请在修改配置后重新启动服务。"}
+{"id":"case_094","category":"zh_en","source_lang":"zh","target_lang":"en","source":"实验结果表明，量化后的模型精度略有下降。"}
+{"id":"case_095","category":"zh_en","source_lang":"zh","target_lang":"en","source":"这个零件需要定期润滑以减少磨损。"}
+{"id":"case_096","category":"zh_en","source_lang":"zh","target_lang":"en","source":"控制器根据传感器数据实时调整输出。"}
+{"id":"case_097","category":"zh_en","source_lang":"zh","target_lang":"en","source":"论文中给出的公式与代码实现并不一致。"}
+{"id":"case_098","category":"zh_en","source_lang":"zh","target_lang":"en","source":"下载前请先确认本地是否已有完整模型。"}
+{"id":"case_099","category":"zh_en","source_lang":"zh","target_lang":"en","source":"我们只在电池供电时测量了能耗。"}
+{"id":"case_100","category":"zh_en","source_lang":"zh","target_lang":"en","source":"长文本应按照句子边界分段处理，避免截断。"}

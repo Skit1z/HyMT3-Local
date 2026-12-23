@@ -1,0 +1,6 @@
+config,avg_power_w,workload
+t2_ub128,5.78,samples=1 avg_power_w=5.78
+t4_ub128,5.78,samples=1 avg_power_w=5.78
+t2_ub64,5.78,samples=1 avg_power_w=5.78
+t2_ub256,5.78,samples=1 avg_power_w=5.78
+t2_ngl0,5.78,samples=1 avg_power_w=5.78
