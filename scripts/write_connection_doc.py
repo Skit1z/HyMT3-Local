@@ -131,6 +131,21 @@ python3 scripts/translate.py --glossary "PINN=物理信息神经网络" --file p
 `translate.py` 会自动从 `config/runtime.json`（或环境变量
 `HYMT3_API_KEY`）读取 API Key。
 
+## 吞吐与并发（推荐设置）
+
+生成上限约 50 tok/s，每秒请求数上限 ≈ 50 ÷ 单请求输出 token 数
+（llama-bench tg64，Apple M4 实测；预填充约 680 tok/s；其他机器按比例缩放）。
+
+| 设置 | 适用 | 实测上限（段落级，输出 ~45 token） |
+|---|---|---|
+| 默认并行数 1（单槽串行） | 个人/单客户端 | ~1 req/s（短句输出 ~12 token 时 ~4 req/s）；并发只排队、聚合速率不变，第 N 个请求延迟 ≈ N×单请求耗时 |
+| 单实例多槽：`parallel: 4` 且 `ctx_size: 8192`（每槽 = 总 ctx ÷ 槽数） | 需要真并发 | ~1.9 req/s（4 并发）~2.3 req/s（8 并发），约单槽 2 倍；内存 1045→1412 MiB，单请求延迟变长 |
+| 同机多副本（多实例） | 不推荐 | 双实例同机实测聚合 ≈ 单实例（~0.9 req/s）、延迟翻倍、每副本 +~1 GB——同机 GPU/带宽争抢；副本只用于多机部署 |
+
+客户端超时建议按「并发数 × 单请求耗时」放大，不要用短超时重试打爆队列。
+改 `config/runtime.json` 的 `parallel`/`ctx_size` 后需重启服务，并重跑
+`python3 scripts/write_connection_doc.py`。
+
 ## 服务管理
 
 ```bash
